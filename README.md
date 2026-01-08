@@ -43,9 +43,9 @@ ECOMMERCE_CART/
 
 ---
 
-##⚙️ Installation & Setup
+## ⚙️ Installation & Setup
 
-###1️⃣ Clone the repository
+### 1️⃣ Clone the repository
 
 ```bash
 Copy code
@@ -53,7 +53,7 @@ git clone https://github.com/your-username/ECOMMERCE_CART.git
 cd ECOMMERCE_CART
 ```
 
-###2️⃣ Open in browser
+### 2️⃣ Open in browser
 You can simply open index.html in a browser:
 
 ```bash
@@ -64,7 +64,7 @@ Or use Live Server in VS Code.
 
 ---
 
-###✨ Usage
+### ✨ Usage
 -View the list of products.
 
 -Click Add to cart to add an item.
@@ -95,7 +95,7 @@ Or use Live Server in VS Code.
 
 ---
 
-##🤝 Contributing
+## 🤝 Contributing
 
 -Contributions are welcome!
 

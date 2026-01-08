@@ -81,7 +81,7 @@ Or use Live Server in VS Code.
 
 
 
-##🔮 Future Improvements
+## 🔮 Future Improvements
 
 -Persist cart data using LocalStorage
 

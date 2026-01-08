@@ -49,7 +49,7 @@ ECOMMERCE_CART/
 
 ```bash
 Copy code
-git clone https://github.com/your-username/ECOMMERCE_CART.git
+git clone https://github.com/Jagannath-Roy/ECOMMERCE_CART.git
 cd ECOMMERCE_CART
 ```
 
